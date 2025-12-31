@@ -1,0 +1,19 @@
+<h2>Edit Person</h2>
+
+<form>
+  <label>
+    Name:
+    <input type="text" [(ngModel)]="person.name" name="name">
+  </label>
+  <br><br>
+
+  <label>
+    Email:
+    <input type="email" [(ngModel)]="person.email" name="email">
+  </label>
+  <br><br>
+
+  <button type="button" (click)="update()">Update</button>
+  &nbsp;
+  <button type="button" (click)="cancel()">Cancel</button>
+</form>
